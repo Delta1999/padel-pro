@@ -1,0 +1,5 @@
+Animaciones de captura de movimiento: Universal Animation Library 1 y 2 (UAL1/UAL2)
+Autor: Quaternius — https://quaternius.com
+Licencia: CC0 1.0 (dominio público)
+
+clips.json se genera con tools/bake_clips.mjs retargeteando esos clips al esqueleto de los atletas.
